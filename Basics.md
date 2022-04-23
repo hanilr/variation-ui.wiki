@@ -1,0 +1,32 @@
+![vn_warn](https://user-images.githubusercontent.com/77579421/164914568-c970e088-4a46-42f6-8c01-c8831842669c.png) You need to define ` #define VN_IMPLEMENTATION ` before ` #include "vn.h" `
+```c
+#define VN_IMPLEMENTATION
+#include "vn.h"
+```
+![vn_info](https://user-images.githubusercontent.com/77579421/164914586-3a07c7ba-2581-4a80-ac31-21241f814dbf.png) Because in header file codes is locked and when you define this name you unlock the code. This information is important, because generally if you want to use single-header library you need to use this method.
+
+![vn_example](https://user-images.githubusercontent.com/77579421/164914727-7eb0b363-f8e6-41da-87c5-4104920a23c2.png) Lets try this method:
+```c
+#include <stdio.h> /* STANDARD INPUT/OUTPUT LIBRARY */
+
+#define VN_IMPLEMENTATION /* UNLOCK THE CODE */
+#include "vn.h" /* INCLUDING THE LIBRARY */
+
+int main()
+{
+   vn_clear(); /* TERMINAL SCREEN CLEAR */
+
+   return 0;
+}
+```
+![vn_info](https://user-images.githubusercontent.com/77579421/164914870-0aa128f5-2d38-4f7c-89a6-e5e26c7e73c6.png) In this code you included the library then used terminal screen clear function.
+
+![vn_warn](https://user-images.githubusercontent.com/77579421/164915063-898d00da-43d5-46f3-a550-d6bb1baf550b.png) Like this you can use 2 more of them for this library
+* 'VN_IMPEMENTATION' > Unlock the code
+* 'VN_COLOR' > Unlock the color section
+* 'VN_WIDGET' > Unlock the widget section
+
+![vn_info](https://user-images.githubusercontent.com/77579421/164915127-d02d6d1c-d826-4c6f-bcd6-b20dfdd50e56.png) Basically they all have the same meaning, each section in the library is divided into categories and you have to define the name of that section to use it.
+> 'VN_COLOR' If you want to use custom colors you need to define this name.
+
+> 'VN_WIDGET' If you need more basic but effective ui function you need to define this name. (Require 'VN_COLOR' for colors)

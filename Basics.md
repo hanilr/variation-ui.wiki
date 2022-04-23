@@ -26,13 +26,13 @@ int main()
 ## ![vn](https://user-images.githubusercontent.com/77579421/164916043-3ff49bbc-d925-4882-acea-e37436f3cbbd.png) Information about sections of this library ![vn](https://user-images.githubusercontent.com/77579421/164916049-0f9885c6-4c9b-4465-a320-a4dc9d5a0b0a.png)
 
 ![vn_warn](https://user-images.githubusercontent.com/77579421/164915063-898d00da-43d5-46f3-a550-d6bb1baf550b.png) You can use 2 more of them for this library
-* 'VN_IMPEMENTATION' > Unlock the code
-* 'VN_COLOR' > Unlock the color section
-* 'VN_WIDGET' > Unlock the widget section
+* **'VN_IMPEMENTATION':** _Unlock the code_
+* **'VN_COLOR':** _Unlock the color section_
+* **'VN_WIDGET':** _Unlock the widget section_
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164915127-d02d6d1c-d826-4c6f-bcd6-b20dfdd50e56.png) Basically they all have the same meaning, each section in the library is divided into categories and you have to define the name of that section to use it.
-> 'VN_COLOR' If you want to use custom colors you need to define this name.
+* **'VN_COLOR':** _If you want to use custom colors you need to define this name._
 
-> 'VN_WIDGET' If you need more basic but effective ui function you need to define this name. (Require 'VN_COLOR' for colors)
+* **'VN_WIDGET':** _If you need more basic but effective ui function you need to define this name. (Require 'VN_COLOR' for colors)_
 
 > You can find informations about this sections in the wiki.

@@ -5,7 +5,7 @@
 #define VN_IMPLEMENTATION
 #include "vn.h"
 ```
-![vn_info](https://user-images.githubusercontent.com/77579421/164914586-3a07c7ba-2581-4a80-ac31-21241f814dbf.png) Because in header file codes is locked and when you define this name you unlock the code. This information is important, because generally if you want to use single-header library you need to use this method.
+![vn_info](https://user-images.githubusercontent.com/77579421/164914586-3a07c7ba-2581-4a80-ac31-21241f814dbf.png) Because in header file codes are locked and when you define this name you unlock the code. This information is important, because generally if you want to use single-header library you need to use this method.
 
 ![vn_example](https://user-images.githubusercontent.com/77579421/164914727-7eb0b363-f8e6-41da-87c5-4104920a23c2.png) Lets try this method:
 ```c
@@ -33,6 +33,6 @@ int main()
 ![vn_info](https://user-images.githubusercontent.com/77579421/164915127-d02d6d1c-d826-4c6f-bcd6-b20dfdd50e56.png) Basically they all have the same meaning, each section in the library is divided into categories and you have to define the name of that section to use it.
 * **'VN_COLOR':** _If you want to use custom colors you need to define this name._
 
-* **'VN_WIDGET':** _If you need more basic but effective ui function you need to define this name. (Require 'VN_COLOR' for colors)_
+* **'VN_WIDGET':** _If you need more basic but effective ui functions you need to define this name. (Require 'VN_COLOR' for colors)_
 
 > You can find informations about this sections in the wiki.

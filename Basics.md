@@ -35,4 +35,4 @@ int main()
 
 > 'VN_WIDGET' If you need more basic but effective ui function you need to define this name. (Require 'VN_COLOR' for colors)
 
-> You can find informations about this functions
+> You can find informations about this sections in the wiki.

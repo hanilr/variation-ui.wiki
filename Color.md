@@ -4,6 +4,8 @@
 
 ![vn_warn](https://user-images.githubusercontent.com/77579421/164947459-76e929cd-382a-4211-b923-3d0aff03e40b.png) Some terminals may not support or not completely support ascii escape sequence.
 
+# ![vn](https://user-images.githubusercontent.com/77579421/164948020-4be9b5dd-c0ed-4319-9a18-2af24ece7ca2.png) Example ![vn](https://user-images.githubusercontent.com/77579421/164948024-f5b83f7a-d33c-4320-b288-5ef5ac7fba36.png)
+
 ![vn_info](https://user-images.githubusercontent.com/77579421/164947501-6cd03823-2331-4556-919a-964bfc9b07ce.png) So, how can we use colors? No need to explain anything, you can clearly understand with take a look to code.
 
 ![vn_example](https://user-images.githubusercontent.com/77579421/164947556-c709f155-4950-41dc-9b4a-5a4e1ec1e85a.png) Let's do it! ![vn_example](https://user-images.githubusercontent.com/77579421/164947563-cb3cd510-dd78-4fc8-97dd-f5604a1f42bd.png)

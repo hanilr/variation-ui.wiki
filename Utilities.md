@@ -12,6 +12,8 @@
 
 ![vn_warn](https://user-images.githubusercontent.com/77579421/167700851-0072cfed-b55b-4775-9661-88dc5568eee7.png) You don't need to use this section, only if you want to use. ![vn_warn](https://user-images.githubusercontent.com/77579421/167700851-0072cfed-b55b-4775-9661-88dc5568eee7.png)
 
+# ![vn](https://user-images.githubusercontent.com/77579421/167699491-b0029820-918d-4774-8224-80aee334b4d0.png) Functions ![vn](https://user-images.githubusercontent.com/77579421/167699536-270c69b6-abe7-4258-b9d9-f23aed9433f3.png)
+
 ![vn_info](https://user-images.githubusercontent.com/77579421/167699561-6258676b-d4aa-44c5-9331-7db1783ea000.png) So what you have this section?
 * **vnu_get_repeat(char** ***str, char chr);** _Get character repeat times in a string._
 * **vnu_get_char_instantly();** _Get character without '<Return>' key._

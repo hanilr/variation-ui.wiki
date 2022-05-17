@@ -32,7 +32,7 @@ int main()
 * **'VN_WIDGET':** _Unlock the widget section_
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164915127-d02d6d1c-d826-4c6f-bcd6-b20dfdd50e56.png) Basically they all have the same meaning, each section in the library is divided into categories and you have to define the name of that section to use it.
-* **'VN_COLOR':** _If you want to use library exclusive functions you need to define this name._
+* **'VN_UTIL':** _If you want to use library exclusive functions you need to define this name._
 
 * **'VN_COLOR':** _If you want to use custom colors you need to define this name._
 

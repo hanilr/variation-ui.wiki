@@ -18,5 +18,3 @@
 * **vnu_get_repeat(char** ***str, char chr);** _Get character repeat times in a string._
 * **vnu_get_char_instantly();** _Get character without '<Return>' key._
 * **vnu_get_terminal_size(struct vn_init vn);** _Get terminal sizes to 'vn_init'. (Only for linux)_
-* **vnu_hex_number(int number, int left_side);** _Number to hex._
-* **vnu_hex_letter(char letter, int left_side);** _Letter to hex._

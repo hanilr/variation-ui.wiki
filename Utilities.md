@@ -4,11 +4,11 @@
 
 ![vn_example](https://user-images.githubusercontent.com/77579421/167700271-f99b5ce4-058c-44fe-9df3-77651aa76ec5.png) What you need to do? ![vn_example](https://user-images.githubusercontent.com/77579421/167700271-f99b5ce4-058c-44fe-9df3-77651aa76ec5.png)
 ```c
-#define VN_IMPLEMENTATION /* UNLOCK THE CODE */
+#define VN_UI_IMPLEMENTATION /* UNLOCK THE CODE */
 #define VN_UTIL /* UNLOCK THE UTIL SECTION */
-#include "vn.h" /* INCLUDING THE LIBRARY */
+#include "vn_ui.h" /* INCLUDING THE LIBRARY */
 ```
-![vn_info](https://user-images.githubusercontent.com/77579421/167699561-6258676b-d4aa-44c5-9331-7db1783ea000.png) As you can see there is no difference between 'VN_IMPLEMENTATION'. Only you need to do same thing.
+![vn_info](https://user-images.githubusercontent.com/77579421/167699561-6258676b-d4aa-44c5-9331-7db1783ea000.png) As you can see there is no difference between 'VN_UI_IMPLEMENTATION'. Only you need to do same thing.
 
 ![vn_warn](https://user-images.githubusercontent.com/77579421/167700851-0072cfed-b55b-4775-9661-88dc5568eee7.png) You don't need to use this section, only if you want to use. ![vn_warn](https://user-images.githubusercontent.com/77579421/167700851-0072cfed-b55b-4775-9661-88dc5568eee7.png)
 

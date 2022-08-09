@@ -1,6 +1,6 @@
 # ![vn](https://user-images.githubusercontent.com/77579421/164946278-a6c4b677-cd36-48d5-87dc-67e728cc8b36.png) Terminal UI Functions ![vn](https://user-images.githubusercontent.com/77579421/164946282-29d0fa0d-84d5-4fca-b8e8-6a1f400e57ef.png)
 
-![vn_warn](https://user-images.githubusercontent.com/77579421/164946308-d0790c04-de78-48da-8015-cc7ca4ab7752.png) Only you need 'VN_IMPLEMENTATION' to use this functions.
+![vn_warn](https://user-images.githubusercontent.com/77579421/164946308-d0790c04-de78-48da-8015-cc7ca4ab7752.png) Only you need 'VN_UI_IMPLEMENTATION' to use this functions.
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164946312-ed4d4762-a976-441d-9a8a-b9cc28558c1e.png) Functions:
 * **vn_cursor_visibility(int boolean);** _Set visibility of the terminal cursor. If 'boolean' is 1 then cursor is visible, if 'boolean' is 0 then cursor is invisible._
@@ -18,8 +18,8 @@
 ```c
 #include <stdio.h> /* STANDARD INPUT/OUTPUT LIBRARY */
 
-#define VN_IMPLEMENTATION /* DO NOT FORGET THIS */
-#include "vn.h" /* INCLUDE AFTER DEFINE */
+#define VN_UI_IMPLEMENTATION /* DO NOT FORGET THIS */
+#include "vn_ui.h" /* INCLUDE AFTER DEFINE */
 
 int main()
 {

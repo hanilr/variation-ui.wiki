@@ -39,3 +39,26 @@ int main()
 * **'VN_WIDGET':** _If you need more basic but effective ui functions you need to define this name. (Require 'VN_COLOR' for colors)_
 
 > You can find informations about this sections in the wiki.
+
+## ![vn](https://user-images.githubusercontent.com/77579421/164915981-1ec4a35f-0655-4ac3-b8de-1d7b465be09b.png) Security System ![vn](https://user-images.githubusercontent.com/77579421/164915997-e6ca0b71-70bc-402a-b4f5-6f9a9ecb2949.png)
+
+![vn_warn](https://user-images.githubusercontent.com/77579421/164914568-c970e088-4a46-42f6-8c01-c8831842669c.png) There is 3 ways to secure functions.
+```c
+struct vn_uis /* '0' STOP FUNCTION WHEN ERROR RECEIVED */
+{ /* '1' DON'T STOP FUNCTION WHEN ERROR RECEIVED */
+    int ui_security; /* ONLY '0', '1' AND '2' CAN PROCESS */
+}; /* '2' DON'T DO ANYTHING WHEN ERROR RECEIVED */
+```
+
+![vn_info](https://user-images.githubusercontent.com/77579421/164914586-3a07c7ba-2581-4a80-ac31-21241f814dbf.png) As you can see if function you want to use has error handling situation. You need to define this struct.
+
+![vn_example](https://user-images.githubusercontent.com/77579421/164914727-7eb0b363-f8e6-41da-87c5-4104920a23c2.png) How to use it? ![vn_example](https://user-images.githubusercontent.com/77579421/167700092-57d8d827-c144-4097-891d-9a9f14703907.png)
+```c
+struct vn_uis vns; /* DEFINE ERROR HANDLING SITUATION */
+vns.ui_security = 0; /* STOP FUNCTION WHEN ERROR RECEIVED */
+vns.ui_security = 1; /* DON'T STOP FUNCTION BUT PRINT REASON WHEN ERROR RECEIVED */
+vns.ui_security = 2; /* DON'T DO ANYTHING WHEN ERROR RECEIVED */
+```
+
+![vn_warn](https://user-images.githubusercontent.com/77579421/164914568-c970e088-4a46-42f6-8c01-c8831842669c.png) Currently workable functions:
+* 'vn_color()'

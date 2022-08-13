@@ -10,7 +10,7 @@
 * **Colors**
 * **Widgets**
 
-![vn_info](https://user-images.githubusercontent.com/77579421/164949267-4e090534-df98-415b-8510-9a4f7a4d4af7.png) On the basics page, telling you pre informations about single-header files.
+![vn_info](https://user-images.githubusercontent.com/77579421/164949267-4e090534-df98-415b-8510-9a4f7a4d4af7.png) On the basics page, telling you pre informations about single-header files. Also giving you information about security system.
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164949285-89b96e26-3661-4801-8b32-2458307808d4.png) On the general functions page, giving you informations about simple functions.
 

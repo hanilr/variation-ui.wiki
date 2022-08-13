@@ -25,7 +25,7 @@ int main()
 
 ## ![vn](https://user-images.githubusercontent.com/77579421/164916043-3ff49bbc-d925-4882-acea-e37436f3cbbd.png) Information about sections of this library ![vn](https://user-images.githubusercontent.com/77579421/164916049-0f9885c6-4c9b-4465-a320-a4dc9d5a0b0a.png)
 
-![vn_warn](https://user-images.githubusercontent.com/77579421/164915063-898d00da-43d5-46f3-a550-d6bb1baf550b.png) You can use 2 more of them for this library
+![vn_warn](https://user-images.githubusercontent.com/77579421/164915063-898d00da-43d5-46f3-a550-d6bb1baf550b.png) You can use 3 more of them for this library
 * **'VN_UI_IMPEMENTATION':** _Unlock the variation-ui code_
 * **'VN_UTIL':** _Unlock the utility section_
 * **'VN_COLOR':** _Unlock the color section_

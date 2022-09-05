@@ -7,6 +7,7 @@
 # ![vn](https://user-images.githubusercontent.com/77579421/164948020-4be9b5dd-c0ed-4319-9a18-2af24ece7ca2.png) Example ![vn](https://user-images.githubusercontent.com/77579421/164948024-f5b83f7a-d33c-4320-b288-5ef5ac7fba36.png)
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164947501-6cd03823-2331-4556-919a-964bfc9b07ce.png) So, how can we use colors? No need to explain anything, you can clearly understand with take a look to code.
+> You can use 2 type of function: 'vn_hex_color()' and 'vn_rgb_color()' for use hex or rgb color codes to make strings colourful.
 
 ![vn_example](https://user-images.githubusercontent.com/77579421/164947556-c709f155-4950-41dc-9b4a-5a4e1ec1e85a.png) Let's do it! ![vn_example](https://user-images.githubusercontent.com/77579421/164947563-cb3cd510-dd78-4fc8-97dd-f5604a1f42bd.png)
 ```c
@@ -26,11 +27,11 @@ int main()
 
    struct vnc_color white; /* IF STRUCT NAME WAS A NAME OF THE COLOR THEN YOU CAN UNDERSTAND MUCH EASIER */
    white.is_fore = 0; /* 'is_fore' FOR IS FOREGROUND OR BACKGROUND. IF 'is_fore = 0' THEN YES FOR FOREGROUND, IF 'is_fore = 1' THEN FOR BACKGROUND */
-   white.color = vn_color("ffffff", white.is_fore); /* YOU ONLY NEED A HEX CODE TO DEFINE A COLOR */   
+   white.color = vn_hex_color("ffffff", white.is_fore); /* YOU ONLY NEED A HEX CODE TO DEFINE A COLOR */   
    
    struct vnc_color black;
    black.is_fore = 1; /* FOR BACKGROUND */
-   black.color = vn_color("000000", black.is_fore);
+   black.color = vn_rgb_color(0, 0, 0, black.is_fore);
 
    vn_clear(); /* CLEAR THE TERMINAL SCREEN */
    vn_gotoxy(vn.pos_x, vn.pos_y); /* GO TO CERTAIN POSITION */

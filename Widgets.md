@@ -3,11 +3,48 @@
 * **vn_bg(int pos_x, int pos_y, int width, int height, char** ***bg_color);** _Set background_
 * **vn_frame(int pos_x, int pos_y, int width, int height, char** ***fg_color, char** ***bg_color, char vertical_symbol, char horizontal_symbol);** _Set frame_
 * **vn_label(int pos_x, int pos_y, int width, int height, char** ***fg_color, char** ***bg_color, char** ***text_style, char** ***str);** _Set label_
+* **void vn_line(int pos_x, int pos_y, int width, char** ***bg_color);** _Draw simple line_
 * **vn_progress(int pos_x, int pos_y, int width, int height, char** ***progress_frame_color, char** ***progress_color, int progress_value);** _Set progress bar_
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164948542-9f3e497e-9831-4335-a4fb-e728e7fc671f.png) So how can we use? Apparently you need to use 'VN_COLOR' again (Because of colors). 
 
 ![vn_warn](https://user-images.githubusercontent.com/77579421/164948624-65b88c6e-ca3c-4166-9614-e7c95a29b447.png) But if you don't want to use color you can simply skip arguments with like `vn_label(1, 1, 20, 10, "", "", "", "It's a label!")`
+
+
+
+# ![vn](https://user-images.githubusercontent.com/77579421/164948660-26564ad2-6223-4189-860f-5ef892fb7f2a.png) Draw Simple Line ![vn](https://user-images.githubusercontent.com/77579421/164948665-012e7121-4f2d-49e3-b55a-53eefbccdfdb.png)
+
+
+![vn_example](https://user-images.githubusercontent.com/77579421/164948645-c1ded9d7-089a-4188-a60d-d60e6af37df8.png) Example ![vn_example](https://user-images.githubusercontent.com/77579421/164948654-22e529e8-e220-4dcb-b313-85bd2b266d66.png)
+
+```c
+#include <stdio.h> /* STANDARD INPUT/OUTPUT LIBRARY */
+
+#define VN_UI_IMPLEMENTATION /* DO NOT FORGET THIS */
+#define VN_COLOR /* FOR COLOR SECTION */
+#define VN_WIDGET /* FOR WIDGET SECTION */
+#include "../../../vn_ui.h" /* INCLUDE AFTER DEFINE */
+
+int main()
+{
+   struct vn_init vn; /* FIRST OF ALL DEFINE WINDOW NAME */
+   vn.width = 20; /* WINDOW WIDTH */
+   vn.height = 10; /* WINDOW HEIGHT */
+   vn.pos_x = 2; /* START ROW POSITION */
+   vn.pos_y = 2; /* START COLUMN POSITION */
+
+   struct vnc_color white; /* IF STRUCT NAME WAS A NAME OF THE COLOR THEN YOU CAN UNDERSTAND MUCH EASIER */
+   white.is_fore = 1; /* 'is_fore' FOR IS FOREGROUND OR BACKGROUND. IF 'is_fore = 0' THEN YES FOR FOREGROUND, IF 'is_fore = 1' THEN FOR BACKGROUND */
+   white.color = vn_hex_color("ffffff", white.is_fore); /* YOU ONLY NEED A HEX CODE TO DEFINE A COLOR */   
+
+   vn_clear(); /* CLEAR THE TERMINAL SCREEN */
+   vn_gotoxy(vn.pos_x, vn.pos_y); /* GO TO CERTAIN POSITION */
+   vn_line(vn.pos_x, vn.pos_y, vn.width, white.color);
+
+   vn_end(vn); /* ONLY NEED TO USE 'vn_init' */
+   return 0;
+}
+```
 
 # ![vn](https://user-images.githubusercontent.com/77579421/164948660-26564ad2-6223-4189-860f-5ef892fb7f2a.png) Set background color ![vn](https://user-images.githubusercontent.com/77579421/164948665-012e7121-4f2d-49e3-b55a-53eefbccdfdb.png)
 

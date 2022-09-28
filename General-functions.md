@@ -7,7 +7,9 @@
 > 'boolean' has int data type because not mixed up ansi-c to c++.
 * **vn_clear();** _Clear terminal screen._
 * **void vn_gotoxy(int pos_x, int pos_y);** _Go to certain positions in terminal._
-* **void vn_print(char *str, char *fg_color, char *bg_color, char *str_style);** _Print with color and text style_
+* **void vn_savexy();** _Save current terminal cursor position._
+* **void vn_restorexy();** _Restore saved terminal cursor position._
+* **void vn_print(char** ***str, char** ***fg_color, char** ***bg_color, char** ***str_style);** _Print with color and text style_
 > Need 'VN_COLOR' to use 'fg_color' and 'bg_color', but you can find text styles in `src/lib/vn_conf.h` or 'vn.h' for 'str_style'.
 
 # ![vn](https://user-images.githubusercontent.com/77579421/164946682-49bbf0a3-db4d-4d51-80f6-b95ca6268263.png) Starting and ending ![vn](https://user-images.githubusercontent.com/77579421/164946693-41cee490-1922-4320-a256-76f1e5e21a1b.png)
@@ -19,7 +21,7 @@
 #include <stdio.h> /* STANDARD INPUT/OUTPUT LIBRARY */
 
 #define VN_UI_IMPLEMENTATION /* DO NOT FORGET THIS */
-#include "vn_ui.h" /* INCLUDE AFTER DEFINE */
+#include "../../vn_ui.h" /* INCLUDE AFTER DEFINE */
 
 int main()
 {
@@ -31,7 +33,16 @@ int main()
 
    vn_clear(); /* CLEAR THE TERMINAL SCREEN */
    vn_gotoxy(vn.pos_x, vn.pos_y); /* GO TO CERTAIN POSITION */
-   printf("I'm going to %d and %d!", vn.pos_x, vn.pos_y);
+   printf("I'm going to %d and %d! [1]", vn.pos_x, vn.pos_y);
+   
+   vn_savexy();
+   vn.pos_x = 5;
+   vn.pos_y = 5;
+   vn_gotoxy(vn.pos_x, vn.pos_y);
+   printf("I saved my location and moved here! [2]");
+   
+   vn_restorexy();
+   printf(" | I restored my location and moved a new line! [3]");
 
    vn_end(vn); /* ONLY NEED TO USE 'vn_init' */
    return 0;

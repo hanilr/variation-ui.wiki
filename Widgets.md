@@ -1,9 +1,9 @@
 ![vn_info](https://user-images.githubusercontent.com/77579421/164948266-12aff23e-7862-4f7a-9944-8ad4a5490086.png) Do you need convenience widgets? If you do need, this library has 4 of pre-prepared function!
 
+* **vn_line(int pos_x, int pos_y, int width, char** ***bg_color);** _Draw simple line_
 * **vn_bg(int pos_x, int pos_y, int width, int height, char** ***bg_color);** _Set background_
 * **vn_frame(int pos_x, int pos_y, int width, int height, char** ***fg_color, char** ***bg_color, char vertical_symbol, char horizontal_symbol);** _Set frame_
 * **vn_label(int pos_x, int pos_y, int width, int height, char** ***fg_color, char** ***bg_color, char** ***text_style, char** ***str);** _Set label_
-* **void vn_line(int pos_x, int pos_y, int width, char** ***bg_color);** _Draw simple line_
 * **vn_progress(int pos_x, int pos_y, int width, int height, char** ***progress_frame_color, char** ***progress_color, int progress_value);** _Set progress bar_
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/164948542-9f3e497e-9831-4335-a4fb-e728e7fc671f.png) So how can we use? Apparently you need to use 'VN_COLOR' again (Because of colors). 

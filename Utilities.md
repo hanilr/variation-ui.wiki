@@ -16,5 +16,5 @@
 
 ![vn_info](https://user-images.githubusercontent.com/77579421/167699561-6258676b-d4aa-44c5-9331-7db1783ea000.png) So what you have this section?
 * **vnu_get_repeat(char** ***str, char chr);** _Get character repeat times in a string._
-* **vnu_get_char_instantly();** _Get character without '<Return>' key._
+* **vnu_get_char_instantly();** _Get character without '<Return>' key. (Only for linux)_
 * **vnu_get_terminal_size(struct vn_init vn);** _Get terminal sizes to 'vn_init'. (Only for linux)_
